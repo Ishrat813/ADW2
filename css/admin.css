@@ -1,0 +1,102 @@
+/* ==========================================================================
+   ANAS DESIGNING WEAR — Admin Dashboard (admin.css)
+   ========================================================================== */
+
+.admin-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  min-height: 100vh;
+}
+
+.admin-sidebar {
+  background: var(--bg-sand);
+  border-bottom: 1px solid var(--border);
+  padding: 20px;
+}
+
+.admin-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.admin-nav a {
+  padding: 8px 12px;
+  font-size: 0.8rem;
+  border: 1px solid var(--border);
+  background: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+.admin-nav a.active, .admin-nav a:hover {
+  background: var(--accent-olive);
+  color: #F5F1E9;
+  border-color: var(--accent-olive);
+}
+
+.admin-main {
+  padding: 24px 20px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  margin-bottom: 28px;
+}
+
+.stat-card {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  padding: 20px;
+}
+
+.stat-card .stat-value {
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  color: var(--accent-olive);
+}
+
+.stat-card .stat-label {
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--text-secondary);
+}
+
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+}
+
+table.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 640px;
+}
+
+.admin-table th, .admin-table td {
+  text-align: left;
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.88rem;
+}
+
+.admin-table th {
+  background: var(--bg-sand);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+}
+
+.admin-notice {
+  background: #FFF8F5;
+  border-left: 3px solid var(--accent-terracotta);
+  padding: 14px 18px;
+  font-size: 0.86rem;
+  color: var(--text-primary);
+  margin-bottom: 24px;
+}

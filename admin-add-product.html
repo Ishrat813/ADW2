@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Add Product | ADW Admin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500&family=Inter:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/admin.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body data-admin-page="add-product">
+<div class="admin-layout">
+  <aside class="admin-sidebar">
+    <a href="index.html" style="font-family:var(--font-serif);font-size:1.2rem;letter-spacing:0.12em;display:block;">ANAS ADMIN</a>
+    <nav class="admin-nav"><a href="admin-dashboard.html" class="">Dashboard</a><a href="admin-products.html" class="">Products</a><a href="admin-add-product.html" class="active">Add Product</a><a href="admin-edit-product.html" class="">Edit Product</a><a href="admin-categories.html" class="">Categories</a><a href="admin-collections.html" class="">Collections</a><a href="admin-orders.html" class="">Local Enquiries</a><a href="admin-banners.html" class="">Banners</a><a href="admin-settings.html" class="">Settings</a><a href="#" onclick="adminLogout();return false;">Logout</a><a href="index.html">View Storefront</a></nav>
+  </aside>
+  <main class="admin-main">
+    <div class="admin-notice"><strong>Security Notice:</strong> This frontend-only admin panel uses browser LocalStorage for demonstration only and is not secure for real production authentication. Data does not sync between devices.</div>
+    
+<h1 style="font-size:2rem;margin-bottom:20px;">Add New Product</h1>
+<form id="admin-add-product-form" class="prose-card" style="margin:0;max-width:680px;">
+  <div class="form-group"><label>Product Name</label><input id="ap-name" class="form-control" required /></div>
+  <div class="form-group"><label>Category</label><select id="ap-cat" class="form-control">
+    <option value="sherwani">Sherwanis</option><option value="wedding-wear">Wedding Wear</option>
+    <option value="indo-western">Indo-Western</option><option value="designer-suits">Designer Suits</option>
+    <option value="kurta-sets">Kurta Sets</option><option value="blazers">Blazers</option>
+    <option value="formal-wear">Formal Wear</option><option value="casual-wear">Casual Wear</option>
+    <option value="shirts">Shirts</option><option value="trousers">Trousers</option>
+  </select></div>
+  <div class="form-group"><label>Price (INR)</label><input id="ap-price" type="number" class="form-control" required /></div>
+  <div class="form-group"><label>Discounted Price (Optional)</label><input id="ap-discount" type="number" class="form-control" /></div>
+  <div class="form-group"><label>Sizes (comma-separated)</label><input id="ap-sizes" class="form-control" value="38,40,42,44" /></div>
+  <div class="form-group"><label>Colours (comma-separated)</label><input id="ap-colors" class="form-control" value="Ivory,Olive" /></div>
+  <div class="form-group"><label>Stock Status</label><input id="ap-stock" class="form-control" value="In Stock" /></div>
+  <div class="form-group"><label>Image Path or URL</label><input id="ap-img" class="form-control" value="assets/products/sherwani-1.svg" /></div>
+  <div class="form-group"><label>Description</label><textarea id="ap-desc" class="form-control" rows="3"></textarea></div>
+  <div style="display:flex;gap:18px;margin-bottom:18px;">
+    <label><input type="checkbox" id="ap-new" checked /> New Arrival</label>
+    <label><input type="checkbox" id="ap-best" /> Best Seller</label>
+  </div>
+  <button type="submit" class="btn btn-primary">Save Product</button>
+</form>
+
+  </main>
+</div>
+<script src="js/store.js"></script>
+<script src="js/products.js"></script>
+<script src="js/main.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>

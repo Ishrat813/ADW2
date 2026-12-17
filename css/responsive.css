@@ -1,0 +1,31 @@
+/* ==========================================================================
+   ANAS DESIGNING WEAR — Mobile-First Breakpoints (responsive.css)
+   Tested conceptually: 360, 375, 390, 430, 768, 1024, 1440px
+   ========================================================================== */
+
+@media (min-width: 768px) {
+  .container { padding: 0 32px; }
+  .section { padding: 80px 0; }
+  .category-grid { grid-template-columns: repeat(4, 1fr); gap: 20px; }
+  .product-grid { grid-template-columns: repeat(3, 1fr); gap: 24px 20px; }
+  .lookbook-grid { grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .editorial-split { grid-template-columns: 1fr 1fr; gap: 48px; }
+  .footer-grid { grid-template-columns: repeat(2, 1fr); }
+  .footer-bottom { flex-direction: row; justify-content: space-between; }
+  .shop-toolbar { flex-direction: row; justify-content: space-between; align-items: center; }
+  .product-detail-layout { grid-template-columns: 1.1fr 0.9fr; gap: 48px; }
+  .sticky-cart-bar { display: none; }
+  .cart-layout { grid-template-columns: 1.4fr 0.8fr; gap: 40px; }
+  .stats-grid { grid-template-columns: repeat(4, 1fr); }
+}
+
+@media (min-width: 1024px) {
+  .nav-desktop { display: flex; }
+  .hamburger-btn { display: none; }
+  .product-grid { grid-template-columns: repeat(4, 1fr); }
+  .footer-grid { grid-template-columns: 1.4fr 1fr 1fr 1.2fr; }
+  .admin-layout { grid-template-columns: 240px 1fr; }
+  .admin-sidebar { border-bottom: none; border-right: 1px solid var(--border); }
+  .admin-nav { flex-direction: column; }
+  .admin-main { padding: 36px 40px; }
+}

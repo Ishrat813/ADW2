@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Products | ADW Admin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500&family=Inter:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/admin.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body data-admin-page="products">
+<div class="admin-layout">
+  <aside class="admin-sidebar">
+    <a href="index.html" style="font-family:var(--font-serif);font-size:1.2rem;letter-spacing:0.12em;display:block;">ANAS ADMIN</a>
+    <nav class="admin-nav"><a href="admin-dashboard.html" class="">Dashboard</a><a href="admin-products.html" class="active">Products</a><a href="admin-add-product.html" class="">Add Product</a><a href="admin-edit-product.html" class="">Edit Product</a><a href="admin-categories.html" class="">Categories</a><a href="admin-collections.html" class="">Collections</a><a href="admin-orders.html" class="">Local Enquiries</a><a href="admin-banners.html" class="">Banners</a><a href="admin-settings.html" class="">Settings</a><a href="#" onclick="adminLogout();return false;">Logout</a><a href="index.html">View Storefront</a></nav>
+  </aside>
+  <main class="admin-main">
+    <div class="admin-notice"><strong>Security Notice:</strong> This frontend-only admin panel uses browser LocalStorage for demonstration only and is not secure for real production authentication. Data does not sync between devices.</div>
+    
+<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;flex-wrap:wrap;gap:10px;">
+  <h1 style="font-size:2rem;">Products</h1>
+  <a href="admin-add-product.html" class="btn btn-primary btn-sm">+ Add Product</a>
+</div>
+<div class="table-wrap"><table class="admin-table"><thead><tr><th>ID</th><th>Name</th><th>Category</th><th>Price</th><th>Status</th><th>Action</th></tr></thead><tbody id="admin-products-tbody"></tbody></table></div>
+
+  </main>
+</div>
+<script src="js/store.js"></script>
+<script src="js/products.js"></script>
+<script src="js/main.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>
